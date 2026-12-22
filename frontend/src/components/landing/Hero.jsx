@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 const Hero = () => {
     return (
-        <section className="relative px-6 py-24 md:py-32 overflow-hidden flex flex-col lg:flex-row items-center max-w-7xl mx-auto gap-12">
+        <section className="relative px-6 py-24 md:py-10 overflow-hidden flex flex-col lg:flex-row items-center max-w-7xl mx-auto gap-12">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[var(--cream)] via-[var(--bg)] to-[var(--bg)] -z-10 opacity-50"></div>
             
             {/* Left Content */}
@@ -77,9 +77,9 @@ const Hero = () => {
                                 <div className="h-3 w-2/3 bg-[var(--line)] rounded mt-2 animate-pulse"></div>
                             </div>
                             
-                            <div className="bg-[var(--ink)] p-4 rounded-xl rounded-tr-none self-end w-5/6 ml-auto">
-                                <div className="h-3 w-full bg-white/20 rounded"></div>
-                                <div className="h-3 w-3/4 bg-white/20 rounded mt-2"></div>
+                            <div className="bg-[var(--accent)] p-4 rounded-xl rounded-tr-none self-end w-5/6 ml-auto shadow-md">
+                                 <div className="h-3 w-full bg-[var(--accent-ink)]/20 rounded"></div>
+                                 <div className="h-3 w-3/4 bg-[var(--accent-ink)]/20 rounded mt-2"></div>
                             </div>
                         </div>
 

@@ -15,12 +15,12 @@ import { TabSkeleton, TabError, TabButton } from '../components/document/Documen
 
 // ─── Tab Configuration ────────────────────────────────────────────────────────
 const TAB_CONFIG = [
-    { id: 'summary',    label: '📄 Summary',    stateKey: 'summary',   apiFn: generateSummary },
-    { id: 'chat',       label: '💬 Q&A Chat',   stateKey: null,        apiFn: null },
-    { id: 'keywords',   label: '🏷️ Keywords',   stateKey: 'keywords',  apiFn: generateKeywords },
-    { id: 'quiz',       label: '🧠 Quiz',        stateKey: 'quiz',      apiFn: generateQuiz },
-    { id: 'flashcards', label: '📌 Flashcards', stateKey: 'flashcards', apiFn: generateFlashcards },
-    { id: 'analysis',   label: '📊 Analysis',   stateKey: 'questions', apiFn: generateQuestions },
+    { id: 'summary',    label: 'Summary',    stateKey: 'summary',   apiFn: generateSummary },
+    { id: 'chat',       label: 'Q&A Chat',   stateKey: null,        apiFn: null },
+    { id: 'keywords',   label: 'Keywords',   stateKey: 'keywords',  apiFn: generateKeywords },
+    { id: 'quiz',       label: 'Quiz',        stateKey: 'quiz',      apiFn: generateQuiz },
+    { id: 'flashcards', label: 'Flashcards', stateKey: 'flashcards', apiFn: generateFlashcards },
+    { id: 'analysis',   label: 'Analysis',   stateKey: 'questions', apiFn: generateQuestions },
 ];
 
 // ─── Per-tab state factory ────────────────────────────────────────────────────
