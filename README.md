@@ -1,10 +1,10 @@
-📄 AI Document Analyzer
+# 📄 AI Document Analyzer
 
 An AI-powered document analysis web application built using the **MERN Stack** and **Google Gemini API**. Upload documents, generate AI-powered summaries, ask questions, extract keywords, create quizzes, flashcards, and gain intelligent insights from your files.
 
 ---
 
-🚀 Features
+## 🚀 Features
 
 🔐 Authentication
 - User Registration
@@ -13,7 +13,7 @@ An AI-powered document analysis web application built using the **MERN Stack** a
 - Protected Routes
 - Secure Password Hashing
 
-📂 Document Management
+## 📂 Document Management
 - Upload PDF, DOCX, and TXT files
 - View Uploaded Documents
 - Download Documents
@@ -30,13 +30,13 @@ An AI-powered document analysis web application built using the **MERN Stack** a
 - Interview Questions
 - Sentiment Analysis
 
-📊 Dashboard
+## 📊 Dashboard
 - Total Documents
 - Recent Uploads
 - Storage Usage
 - AI Activity Overview
 
-🎨 Modern UI
+## 🎨 Modern UI
 - Responsive Design
 - Tailwind CSS
 - Framer Motion Animations
@@ -45,7 +45,7 @@ An AI-powered document analysis web application built using the **MERN Stack** a
 
 ---
 
-🛠 Tech Stack
+## 🛠 Tech Stack
 
 Frontend
 - React.js (Vite)
